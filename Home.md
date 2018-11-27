@@ -1,5 +1,6 @@
 
-# Operating System Candidates for Robox Induction
+# Operating System Candidates
+The following operating systems are all being considered as potential additions to the Robox project. Which get added, and when is largely determined by popularity of the distro, community interest, and available resources. Feel free to voice your support for any of the candidates below.
 
 ## Forks or Variants of Current Distros
 * Devuan (ttps://devuan.org/)
